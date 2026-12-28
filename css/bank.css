@@ -101,3 +101,9 @@ ul.signs { list-style: none; padding: 0; margin: 0; display: grid; grid-template
 body.bank main ul.signs a { display: flex; flex-direction: column; align-items: center; gap: 8px; height: 100%; padding: 12px; border: 1px solid #e5e5e5; border-radius: 12px; color: inherit; text-decoration: none; text-align: center; font-size: .95rem; line-height: 1.4; }
 body.bank main ul.signs a:hover { border-color: #1e5c3f; color: #1e5c3f; }
 ul.signs img { width: 96px; height: 96px; object-fit: contain; }
+.stations-note { margin-top: 28px; color: #6c757d; font-size: .9rem; }
+ul.stations, ul.counties { padding-left: 1.2rem; columns: 2 220px; }
+section.station dl { margin: 0; }
+section.station dt { float: left; clear: left; width: 7.5em; font-weight: 600; }
+section.station dd { margin: 0 0 6px 7.5em; overflow-wrap: anywhere; }
+@media (max-width: 575.98px) { section.station dt { float: none; width: auto; } section.station dd { margin-left: 0; } }
