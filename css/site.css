@@ -136,7 +136,7 @@ section.contact ul.list-social li.social-google-plus a:hover {
 }
 
 section.bank-entry { padding: 80px 0; background: #fff; }
-section.bank-entry .btn { margin: 8px; }
+section.bank-entry .btn { margin: 8px; white-space: normal; }
 
 section.exam-guide {
   padding: 80px 0;

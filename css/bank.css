@@ -32,6 +32,10 @@ ol.questions .zh-link { font-size: 0.8rem; margin-left: 8px; font-weight: 400; }
 body.bank .notice { color: #5a6268; font-size: 0.9rem; }
 .download-card .badge-link { margin-right: 12px; }
 .guide ul { padding-left: 1.2em; }
+.faq h3 { font-size: 1.2rem; margin-top: 28px; }
+.faq .sources { font-size: 0.9rem; color: #5a6268; }
+.faq .sources a { margin-right: 10px; }
+body.landing .faq a { color: #1e5c3f; text-decoration: underline; }
 .guide h3 { font-size: 1.2rem; margin-top: 28px; }
 .guide .sources { font-size: 0.9rem; color: #5a6268; }
 .guide .sources a { margin-right: 10px; }
@@ -107,3 +111,6 @@ section.station dl { margin: 0; }
 section.station dt { float: left; clear: left; width: 7.5em; font-weight: 600; }
 section.station dd { margin: 0 0 6px 7.5em; overflow-wrap: anywhere; }
 @media (max-width: 575.98px) { section.station dt { float: none; width: auto; } section.station dd { margin-left: 0; } }
+/* translated labels are too long for the 7.5em column */
+html:not([lang="zh-Hant"]) section.station dt { float: none; width: auto; }
+html:not([lang="zh-Hant"]) section.station dd { margin-left: 0; }
